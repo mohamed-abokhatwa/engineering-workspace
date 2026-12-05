@@ -1,14 +1,14 @@
 {
  "EngineeringWorkspace-Setup-win64.exe": {
-  "bytes": 2212182534,
-  "mtime": 1796244507,
+  "bytes": 1171604925,
+  "mtime": 1796418207,
   "public_name": "EngineeringWorkspace-Setup.exe",
-  "sha256": "5e61a0ca3d11bcb355591f9f47a578e4ced68103762bdeb940f222241172b773"
+  "sha256": "b26432a464fb2f8c401ccceeff339279a25d1b34f7c45b3d5fe97b2fa5ed9e37"
  },
- "EngineeringWorkspace-r277.pkg": {
-  "bytes": 2233704284,
-  "mtime": 1796252281,
+ "EngineeringWorkspace-r279.pkg": {
+  "bytes": 1212685250,
+  "mtime": 1796444910,
   "public_name": "EngineeringWorkspace.pkg",
-  "sha256": "fc806a117b82f0b3b82695bc47ca5f2505872dd7fcd36e5d8814845fd215d8ba"
+  "sha256": "ad55ee3a61bb1904ec8c64ead645def4b20aded9a6c9ea56bc8fac9f9bbfde32"
  }
 }
